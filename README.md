@@ -1,23 +1,23 @@
-# Santiago Dev Portfolio
+# ¡Hola! 👋 Soy Santiago
 
-Repositorio donde documento mi aprendizaje y proyectos de programación.
+🚀 Estudiante de programación con enfoque en Inteligencia Artificial y desarrollo de software.
 
-## Sobre mí
+Actualmente estoy aprendiendo:
+- 🐍 Python
+- 🔧 Git y GitHub
+- 🧠 Lógica de programación
+- 🤖 Fundamentos de Inteligencia Artificial
 
-Soy Santiago Soria, estudiante de programación enfocado en desarrollo web, JavaScript y creación de proyectos propios.
+Mi objetivo es convertirme en desarrollador de software especializado en IA, creando aplicaciones, herramientas y proyectos que utilicen inteligencia artificial.
 
 ## Tecnologías que estoy aprendiendo
-
-- HTML
-- CSS
-- JavaScript
+- Python
 - Git
 - GitHub
+- Visual Studio Code
 
-## Proyectos
-
-🚧 En construcción
-
-## Objetivo
-
-Crear proyectos reales, mejorar mis habilidades de programación y prepararme profesionalmente como desarrollador.
+## Objetivos
+- Aprender Python en profundidad.
+- Dominar estructuras de datos y algoritmos.
+- Estudiar Machine Learning e Inteligencia Artificial.
+- Construir proyectos para mi portfolio.
