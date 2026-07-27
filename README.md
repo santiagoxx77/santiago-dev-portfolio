@@ -7,14 +7,6 @@ Mi objetivo: crear herramientas que resuelvan problemas usando IA y software bie
 
 ---
 
-## 🚀 Proyectos
-
-| Proyecto | Descripción | Tech Stack | Demo |
-| **[Sistema de Vida](link-a-tu-repo-sistema-vida)** | Sistema de gestión de vida/estadísticas con lógica de estados, inventario y persistencia local. | HTML, CSS, JavaScript | [Ver demo](link) |
-| **[Próximo: To-Do App Python](link)** | API + interfaz para gestión de tareas con persistencia en base de datos. | Python, SQLite | En desarrollo |
-
----
-
 ## 🛠️ Stack Técnico
 
 **Lenguajes:** Python, JavaScript, HTML/CSS  
