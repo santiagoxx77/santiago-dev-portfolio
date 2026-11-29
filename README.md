@@ -1,6 +1,6 @@
 # Santiago Soria — Developer Portfolio
 
-> **16 años. Argentina. Construyendo software con Python e Inteligencia Artificial.**
+> **17 años. Argentina. Construyendo software con Python e Inteligencia Artificial.**
 
 No soy un dev senior (todavía), pero soy un dev que **construye cosas reales**, aprende rápido y no se rinde.  
 Mi objetivo: crear herramientas que resuelvan problemas usando IA y software bien hecho.
